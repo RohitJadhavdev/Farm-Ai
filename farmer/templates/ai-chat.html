@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Krushi AI Assistant</title>
+
+<link rel="stylesheet" href="../css/ai-chat.css">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+<div class="logo">
+🌾 <span>Krushi AI</span>
+</div>
+
+
+<div class="nav-icons">
+
+<i class="fa fa-search"></i>
+
+<i class="fa fa-bell"></i>
+
+<i class="fa fa-moon" id="darkMode"></i>
+
+<i class="fa fa-user"></i>
+
+</div>
+
+</header>
+
+
+
+<!-- MAIN -->
+
+<section class="chat-container">
+
+
+<!-- GREETING -->
+
+<div class="welcome">
+
+<h2>
+👋 Good Morning, Rohit
+</h2>
+
+<p>
+How can I help you today?
+</p>
+
+</div>
+
+
+
+<!-- QUICK BUTTONS -->
+
+<div class="quick-actions">
+
+
+<button>
+🌾 Crop Advice
+</button>
+
+
+<button>
+🐛 Disease
+</button>
+
+
+<button>
+🌦 Weather
+</button>
+
+
+<button>
+💰 Market
+</button>
+
+
+</div>
+
+
+
+
+<!-- CHAT BOX -->
+
+<div class="chat-box">
+
+
+<div class="message ai">
+
+<div class="avatar">
+🤖
+</div>
+
+
+<div class="bubble">
+
+<h4>Krushi AI</h4>
+
+<p>
+Hello Rohit 👋<br>
+
+I am your Digital Krushi Officer.
+I can help with crop problems,
+disease detection, weather and
+market information.
+</p>
+
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="message farmer">
+
+
+<div class="avatar">
+👨‍🌾
+</div>
+
+
+<div class="bubble">
+
+<h4>Farmer</h4>
+
+<p>
+My tomato leaves have yellow spots.
+</p>
+
+
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="message ai">
+
+
+<div class="avatar">
+🤖
+</div>
+
+
+<div class="bubble">
+
+<h4>Krushi AI</h4>
+
+
+<p>
+I analyzed your problem.
+</p>
+
+
+<div class="result-card">
+
+
+<h3>
+🐛 Possible Disease
+</h3>
+
+
+<p>
+Early Blight detected
+</p>
+
+
+<span>
+Confidence: 92%
+</span>
+
+
+</div>
+
+
+
+<h4>
+Treatment:
+</h4>
+
+
+<ul>
+
+<li>Remove infected leaves</li>
+
+<li>Maintain proper irrigation</li>
+
+<li>Use recommended fungicide</li>
+
+</ul>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- INPUT AREA -->
+
+
+<div class="input-area">
+
+
+<button class="upload">
+
+<i class="fa fa-camera"></i>
+
+</button>
+
+
+
+<button class="voice">
+
+<i class="fa fa-microphone"></i>
+
+</button>
+
+
+
+<input 
+type="text"
+id="userInput"
+placeholder="Ask your farming question..."
+>
+
+
+
+<button class="send" onclick="sendMessage()">
+
+<i class="fa fa-paper-plane"></i>
+
+</button>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+<script src="../js/ai-chat.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Dashboard</title>
+    <link rel="stylesheet" href="../css/dashb.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>🌾 AI Farmer</h2>
+        <nav>
+        <a href="#">🏠 Dashboard</a>
+        <a href="#">🤖 Ask AI</a>
+        <a href="#">🌱 Crop Advisory</a>
+        <a href="#">🐛 Disease Detection</a>
+        <a href="#">☁ Weather</a>
+        <a href="#">📈 Market Price</a>
+        <a href="#">👤 Profile</a>
+        <a href="#">🚪 Logout</a>
+        </nav>
+    </div>
+
+   <div class="main">
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="topbar">
+
+        <div>
+            <h1>Welcome, Rohit 👋</h1>
+            <p>Let's make today productive for your farm.</p>
+        </div>
+
+        <div class="top-right">
+
+            <div class="weather-box">
+
+                ☀️ <strong>29°C</strong><br>
+                Nashik
+
+            </div>
+
+            <div class="date-box">
+
+                <h3 id="time">10:30 AM</h3>
+                <p id="date">21 July 2026</p>
+
+            </div>
+
+            <button class="notification-btn">🔔</button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= WEATHER ================= -->
+
+    <div class="weather-section">
+
+        <div class="weather-card">
+
+            <h2>🌦 Today's Weather</h2>
+
+            <div class="weather-details">
+
+                <div>
+                    <h3>Temperature</h3>
+                    <p>29°C</p>
+                </div>
+
+                <div>
+                    <h3>Humidity</h3>
+                    <p>68%</p>
+                </div>
+
+                <div>
+                    <h3>Wind</h3>
+                    <p>11 km/h</p>
+                </div>
+
+                <div>
+                    <h3>Rain Chance</h3>
+                    <p>20%</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= TODAY STATUS ================= -->
+
+    <h2 class="section-title">🌱 Today's Crop Status</h2>
+
+    <div class="status-container">
+
+        <div class="status-card">
+
+            <h3>🍅 Tomato</h3>
+
+            <p><strong>Stage:</strong> Flowering</p>
+
+            <p><strong>Health:</strong> 🟢 Excellent</p>
+
+            <p><strong>Water:</strong> Today 5 PM</p>
+
+        </div>
+
+        <div class="status-card">
+
+            <h3>🧅 Onion</h3>
+
+            <p><strong>Stage:</strong> Growing</p>
+
+            <p><strong>Health:</strong> 🟡 Good</p>
+
+            <p><strong>Water:</strong> Tomorrow</p>
+
+        </div>
+
+        <div class="status-card">
+
+            <h3>🌾 Wheat</h3>
+
+            <p><strong>Stage:</strong> Seedling</p>
+
+            <p><strong>Health:</strong> 🔴 Needs Attention</p>
+
+            <p><strong>Water:</strong> Today</p>
+
+        </div>
+
+    </div>
+
+    <!-- ================= TODAY GOALS ================= -->
+
+    <h2 class="section-title">🎯 Today's Goals</h2>
+
+    <div class="goal-card">
+
+        <label>
+            <input type="checkbox">
+            Water Tomato Field
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Spray Organic Fertilizer
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Check Soil Moisture
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Upload Crop Image
+        </label>
+
+        <br><br>
+
+        <div class="progress-bar">
+
+            <div class="progress"></div>
+
+        </div>
+
+        <p>Today's Progress : <strong>75%</strong></p>
+
+    </div>
+
+    <!-- ================= QUICK ACTIONS ================= -->
+
+    <h2 class="section-title">⚡ Quick Actions</h2>
+
+    <div class="action-container">
+
+        <button>🤖 Ask AI</button>
+
+        <button>📷 Scan Crop</button>
+
+        <button>🎤 Voice Query</button>
+
+        <button>☁ Weather</button>
+
+        <button>📈 Market Price</button>
+
+        <button>📢 Schemes</button>
+
+    </div>
+    <!-- ================= WEEKLY PLANNER ================= -->
+
+<h2 class="section-title">📅 Weekly Farm Planner</h2>
+
+<div class="planner-container">
+
+    <div class="planner-card completed">
+        <h3>Monday</h3>
+        <p>💧 Water Tomato Field</p>
+        <span>✅ Completed</span>
+    </div>
+
+    <div class="planner-card completed">
+        <h3>Tuesday</h3>
+        <p>🧪 Apply Organic Fertilizer</p>
+        <span>✅ Completed</span>
+    </div>
+
+    <div class="planner-card active">
+        <h3>Wednesday</h3>
+        <p>🌱 Soil Moisture Check</p>
+        <span>⏳ Today</span>
+    </div>
+
+    <div class="planner-card">
+        <h3>Thursday</h3>
+        <p>🐛 Disease Inspection</p>
+    </div>
+
+    <div class="planner-card">
+        <h3>Friday</h3>
+        <p>🚜 Weed Removal</p>
+    </div>
+
+    <div class="planner-card">
+        <h3>Saturday</h3>
+        <p>🌾 Harvest Preparation</p>
+    </div>
+
+    <div class="planner-card">
+        <h3>Sunday</h3>
+        <p>📊 Farm Report</p>
+    </div>
+
+</div>
+
+<!-- ================= CROP GROWTH ================= -->
+
+<h2 class="section-title">🌱 Crop Growth Progress</h2>
+
+<div class="growth-container">
+
+    <div class="growth-card">
+
+        <h3>🍅 Tomato</h3>
+
+        <p>Flowering Stage</p>
+
+        <div class="progress-bar">
+            <div class="progress tomato"></div>
+        </div>
+
+        <span>70%</span>
+
+    </div>
+
+    <div class="growth-card">
+
+        <h3>🧅 Onion</h3>
+
+        <p>Growing Stage</p>
+
+        <div class="progress-bar">
+            <div class="progress onion"></div>
+        </div>
+
+        <span>55%</span>
+
+    </div>
+
+    <div class="growth-card">
+
+        <h3>🌾 Wheat</h3>
+
+        <p>Seedling Stage</p>
+
+        <div class="progress-bar">
+            <div class="progress wheat"></div>
+        </div>
+
+        <span>30%</span>
+
+    </div>
+
+</div>
+
+<!-- ================= WATERING SCHEDULE ================= -->
+
+<h2 class="section-title">💧 Today's Watering Schedule</h2>
+
+<div class="schedule-container">
+
+    <div class="schedule-card">
+        <h3>🍅 Tomato</h3>
+        <p>🕔 5:00 PM</p>
+        <small>Recommended by AI</small>
+    </div>
+
+    <div class="schedule-card">
+        <h3>🧅 Onion</h3>
+        <p>🌅 Tomorrow 7:00 AM</p>
+        <small>Low Soil Moisture</small>
+    </div>
+
+    <div class="schedule-card">
+        <h3>🌾 Wheat</h3>
+        <p>🕕 6:30 PM</p>
+        <small>Normal Irrigation</small>
+    </div>
+
+</div>
+
+<!-- ================= FERTILIZER REMINDER ================= -->
+
+<h2 class="section-title">🧪 Fertilizer Schedule</h2>
+
+<div class="fertilizer-container">
+
+    <div class="fertilizer-card">
+        <h3>Urea</h3>
+        <p>📅 24 July</p>
+    </div>
+
+    <div class="fertilizer-card">
+        <h3>DAP</h3>
+        <p>📅 28 July</p>
+    </div>
+
+    <div class="fertilizer-card">
+        <h3>Organic Compost</h3>
+        <p>📅 31 July</p>
+    </div>
+
+</div>
+
+<!-- ================= SMART NOTIFICATIONS ================= -->
+
+<h2 class="section-title">🔔 AI Notifications</h2>
+
+<div class="notification-container">
+
+    <div class="notification-card">
+        🌧 Rain expected tomorrow. Delay irrigation.
+    </div>
+
+    <div class="notification-card">
+        🐛 Early pest symptoms detected in wheat.
+    </div>
+
+    <div class="notification-card">
+        📈 Tomato market price increased by 8%.
+    </div>
+
+    <div class="notification-card">
+        🌿 Fertilizer application due in 3 days.
+    </div>
+
+</div>
+<!-- ================= FARM OVERVIEW ================= -->
+
+<h2 class="section-title">📊 Farm Overview</h2>
+
+<div class="stats-container">
+
+    <div class="stats-card">
+        <h3>🌾 Total Crops</h3>
+        <h1>3</h1>
+        <p>Tomato, Onion, Wheat</p>
+    </div>
+
+    <div class="stats-card">
+        <h3>🌱 Farm Area</h3>
+        <h1>5 Acres</h1>
+        <p>Active Cultivation</p>
+    </div>
+
+    <div class="stats-card">
+        <h3>❤️ Crop Health</h3>
+        <h1>92%</h1>
+        <p>Excellent Condition</p>
+    </div>
+
+    <div class="stats-card">
+        <h3>💰 Estimated Profit</h3>
+        <h1>₹2.8L</h1>
+        <p>This Season</p>
+    </div>
+
+</div>
+
+
+<!-- ================= AI RECOMMENDATIONS ================= -->
+
+<h2 class="section-title">🤖 AI Recommendations</h2>
+
+<div class="ai-container">
+
+    <div class="ai-card">
+        <h3>💧 Irrigation Advice</h3>
+        <p>
+            Water your tomato crop after 5 PM today.
+            Rain is expected tomorrow morning, so avoid overwatering.
+        </p>
+    </div>
+
+    <div class="ai-card">
+        <h3>🧪 Fertilizer Advice</h3>
+        <p>
+            Delay Urea application by one day due to expected rainfall.
+        </p>
+    </div>
+
+    <div class="ai-card">
+        <h3>🐛 Disease Alert</h3>
+        <p>
+            Monitor lower leaves of wheat.
+            Early signs of fungal infection may appear because of humidity.
+        </p>
+    </div>
+
+</div>
+
+
+<!-- ================= MARKET PRICE ================= -->
+
+<h2 class="section-title">📈 Today's Market Prices</h2>
+
+<div class="market-container">
+
+    <div class="market-card">
+        <h3>🍅 Tomato</h3>
+        <h2>₹2,350 / Quintal</h2>
+        <span class="up">⬆ +6%</span>
+    </div>
+
+    <div class="market-card">
+        <h3>🧅 Onion</h3>
+        <h2>₹1,850 / Quintal</h2>
+        <span class="down">⬇ -2%</span>
+    </div>
+
+    <div class="market-card">
+        <h3>🌾 Wheat</h3>
+        <h2>₹2,700 / Quintal</h2>
+        <span class="up">⬆ +3%</span>
+    </div>
+
+</div>
+
+
+<!-- ================= WEATHER FORECAST ================= -->
+
+<h2 class="section-title">🌦 7-Day Forecast</h2>
+
+<div class="forecast-container">
+
+    <div class="forecast-card">
+        <h3>Mon</h3>
+        <h1>☀️</h1>
+        <p>30°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <h3>Tue</h3>
+        <h1>🌤️</h1>
+        <p>29°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <h3>Wed</h3>
+        <h1>🌧️</h1>
+        <p>26°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <h3>Thu</h3>
+        <h1>🌦️</h1>
+        <p>27°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <h3>Fri</h3>
+        <h1>☀️</h1>
+        <p>31°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <h3>Sat</h3>
+        <h1>🌧️</h1>
+        <p>28°C</p>
+    </div>
+
+    <div class="forecast-card">
+        <h3>Sun</h3>
+        <h1>☁️</h1>
+        <p>29°C</p>
+    </div>
+
+</div>
+
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<h2 class="section-title">🏆 Achievements</h2>
+
+<div class="achievement-container">
+
+    <div class="achievement-card">
+        🔥
+        <h3>15 Day Farming Streak</h3>
+    </div>
+
+    <div class="achievement-card">
+        🌱
+        <h3>100% Water Schedule Completed</h3>
+    </div>
+
+    <div class="achievement-card">
+        🥇
+        <h3>Excellent Crop Health</h3>
+    </div>
+
+    <div class="achievement-card">
+        🤖
+        <h3>50 AI Queries Completed</h3>
+    </div>
+
+</div>
+
+
+<!-- ================= QUICK TOOLS ================= -->
+
+<h2 class="section-title">⚡ Smart Tools</h2>
+
+<div class="tool-container">
+
+    <button>🤖 Ask AI</button>
+
+    <button>🎤 Voice Assistant</button>
+
+    <button>📷 Scan Crop</button>
+
+    <button>📊 Farm Report</button>
+
+    <button>📥 Download PDF</button>
+
+    <button>📞 Contact Expert</button>
+
+</div>
+<!-- ================= FARMING CALENDAR ================= -->
+
+<h2 class="section-title">🗓️ Farming Calendar</h2>
+
+<div class="calendar-container">
+
+    <div class="calendar-header">
+        <button>&lt;</button>
+        <h3>July 2026</h3>
+        <button>&gt;</button>
+    </div>
+
+    <div class="calendar-grid">
+
+        <div class="day-name">Sun</div>
+        <div class="day-name">Mon</div>
+        <div class="day-name">Tue</div>
+        <div class="day-name">Wed</div>
+        <div class="day-name">Thu</div>
+        <div class="day-name">Fri</div>
+        <div class="day-name">Sat</div>
+
+        <div></div><div></div>
+
+        <div class="day">1</div>
+        <div class="day">2</div>
+        <div class="day">3</div>
+        <div class="day">4</div>
+        <div class="day">5</div>
+
+        <div class="day">6</div>
+        <div class="day">7</div>
+        <div class="day">8</div>
+        <div class="day">9</div>
+        <div class="day">10</div>
+        <div class="day">11</div>
+        <div class="day">12</div>
+
+        <div class="day">13</div>
+        <div class="day">14</div>
+        <div class="day">15</div>
+        <div class="day">16</div>
+        <div class="day">17</div>
+        <div class="day">18</div>
+        <div class="day">19</div>
+
+        <div class="day">20</div>
+        <div class="day today">21</div>
+        <div class="day">22</div>
+        <div class="day">23</div>
+        <div class="day event">24</div>
+        <div class="day">25</div>
+        <div class="day">26</div>
+
+        <div class="day">27</div>
+        <div class="day event">28</div>
+        <div class="day">29</div>
+        <div class="day">30</div>
+        <div class="day">31</div>
+
+    </div>
+
+</div>
+
+<!-- ================= DAILY NOTES ================= -->
+
+<h2 class="section-title">📝 Daily Notes</h2>
+
+<div class="notes-card">
+
+    <textarea placeholder="Write today's farming notes..."></textarea>
+
+    <button>💾 Save Note</button>
+
+</div>
+
+<!-- ================= CROP TIMELINE ================= -->
+
+<h2 class="section-title">🌱 Crop Timeline</h2>
+
+<div class="timeline">
+
+    <div class="timeline-item completed">
+        🌱 Sowing
+    </div>
+
+    <div class="timeline-item completed">
+        🌿 Germination
+    </div>
+
+    <div class="timeline-item active">
+        🌸 Flowering
+    </div>
+
+    <div class="timeline-item">
+        🌾 Harvest
+    </div>
+
+</div>
+
+<!-- ================= EXPENSE SUMMARY ================= -->
+
+<h2 class="section-title">💰 Farm Finance</h2>
+
+<div class="finance-container">
+
+    <div class="finance-card">
+
+        <h3>Total Expense</h3>
+
+        <h1>₹48,000</h1>
+
+    </div>
+
+    <div class="finance-card">
+
+        <h3>Expected Income</h3>
+
+        <h1>₹2,80,000</h1>
+
+    </div>
+
+    <div class="finance-card">
+
+        <h3>Expected Profit</h3>
+
+        <h1>₹2,32,000</h1>
+
+    </div>
+
+</div>
+
+<!-- ================= RECENT ACTIVITY ================= -->
+
+<h2 class="section-title">📋 Recent Activities</h2>
+
+<div class="activity-container">
+
+    <div class="activity">
+        ✅ Watered Tomato Field
+        <span>Today 7:30 AM</span>
+    </div>
+
+    <div class="activity">
+        📷 Uploaded Wheat Image
+        <span>Yesterday</span>
+    </div>
+
+    <div class="activity">
+        🤖 Asked AI about Fertilizer
+        <span>Yesterday</span>
+    </div>
+
+    <div class="activity">
+        🌧 Weather Alert Received
+        <span>2 Days Ago</span>
+    </div>
+
+</div>
+
+<!-- ================= EMERGENCY ALERT ================= -->
+
+<div class="alert-box">
+
+    🚨 Heavy Rain Expected Tomorrow.
+    Delay Fertilizer Application.
+
+</div>
+
+<!-- ================= FLOATING AI BUTTON ================= -->
+
+<div class="floating-ai">
+
+    🤖
+
+</div>
+
+</div>
+       
+
+        
+
+    </div>
+<script src="../js/dashb.js"></script>
+</body>
+</html>

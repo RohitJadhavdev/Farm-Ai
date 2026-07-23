@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Login</title>
+
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="left">
+
+            <h1>🌾 AI Farmer</h1>
+
+            <h2>Welcome Back!</h2>
+
+            <p>
+                Login to access AI crop advice,
+                weather updates and farmer services.
+            </p>
+
+        </div>
+
+        <div class="right">
+
+            <h2>Login</h2>
+
+            <form>
+
+                <input id="i1" type="text" placeholder="Username">
+
+                <input id="i2" type="password" placeholder="Password">
+
+                <button type="button" onclick="login()">Login</button>
+
+            </form>
+
+            <p class="register">
+                Don't have an account?
+                <a href="register.html">Register</a>
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        function login(){
+            let a=document.getElementById("i1").value;
+            let b=document.getElementById("i2").value;
+
+if(a==="Admin" && b==="Pass@123"){
+    window.location.href = "dashb.html";
+}
+else{
+    alert("Invalid username and password");
+}
+}
+    </script>
+</body>
+</html>

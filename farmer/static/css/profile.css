@@ -1,0 +1,214 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #88df8c,
+        #d4e6d5,
+        #81c784
+    );
+
+    background-size:300% 300%;
+
+    animation:bg 8s infinite alternate;
+}
+
+@keyframes bg{
+
+    0%{
+        background-position:left;
+    }
+
+    100%{
+        background-position:right;
+    }
+
+}
+
+.profile{
+
+    width:380px;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    text-align:center;
+
+    padding-bottom:30px;
+
+}
+
+.top{
+
+    background:#2e7d32;
+
+    color:white;
+
+    padding:30px 20px;
+
+}
+
+.top img{
+
+    width:120px;
+    height:120px;
+
+    border-radius:50%;
+
+    border:5px solid white;
+
+    object-fit:cover;
+
+    margin-bottom:15px;
+
+}
+
+.top h2{
+
+    margin-bottom:8px;
+
+}
+
+.details{
+
+    padding:25px;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+
+}
+
+.box{
+
+    background:#f1f8e9;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.box:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.box h3{
+
+    color:#2e7d32;
+
+    font-size:16px;
+
+    margin-bottom:10px;
+
+}
+
+button{
+
+    padding:12px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#2e7d32;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1b5e20;
+
+    transform:scale(1.05);
+
+}
+
+/* *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#e8f5e9;
+}
+
+.profile-card{
+    width:350px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.profile-card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:4px solid #2e7d32;
+    margin-bottom:15px;
+}
+
+.profile-card h2{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.info{
+    text-align:left;
+    margin-top:20px;
+}
+
+.info p{
+    margin:12px 0;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#2e7d32;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+} */

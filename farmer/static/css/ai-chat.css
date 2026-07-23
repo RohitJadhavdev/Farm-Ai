@@ -1,0 +1,617 @@
+/* ================================
+   KRUSHI AI CHAT PAGE
+   Main Styling
+================================ */
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+
+
+body{
+
+    background:#f4fff0;
+    color:#333;
+    min-height:100vh;
+
+}
+
+
+
+/* ================================
+        NAVBAR
+================================ */
+
+
+.navbar{
+
+    height:70px;
+    background:#2e7d32;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 30px;
+
+    color:white;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+
+}
+
+
+
+.logo{
+
+    font-size:26px;
+    font-weight:700;
+
+    display:flex;
+    align-items:center;
+    gap:8px;
+
+}
+
+
+
+.logo span{
+
+    letter-spacing:.5px;
+
+}
+
+
+
+.nav-icons{
+
+    display:flex;
+    gap:25px;
+
+}
+
+
+
+.nav-icons i{
+
+    font-size:20px;
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.nav-icons i:hover{
+
+    transform:scale(1.2);
+
+}
+
+
+
+/* ================================
+        CHAT CONTAINER
+================================ */
+
+
+.chat-container{
+
+    width:90%;
+    max-width:1100px;
+
+    margin:25px auto;
+
+}
+
+
+
+
+/* ================================
+        WELCOME
+================================ */
+
+
+.welcome{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+.welcome h2{
+
+    color:#2e7d32;
+    margin-bottom:8px;
+
+}
+
+
+
+.welcome p{
+
+    color:#555;
+    font-size:18px;
+
+}
+
+
+
+
+
+/* ================================
+        QUICK BUTTONS
+================================ */
+
+
+.quick-actions{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+
+    margin:20px 0;
+
+}
+
+
+
+
+.quick-actions button{
+
+    padding:18px;
+
+    border:none;
+
+    background:#ffffff;
+
+    border-radius:15px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    color:#2e7d32;
+
+    font-weight:600;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+
+.quick-actions button:hover{
+
+    background:#2e7d32;
+
+    color:white;
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+
+
+/* ================================
+        CHAT BOX
+================================ */
+
+
+.chat-box{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    height:500px;
+
+    overflow-y:auto;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.1);
+
+}
+
+
+
+
+
+.message{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+.avatar{
+
+    width:45px;
+
+    height:45px;
+
+    background:#e8f5e9;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+}
+
+
+
+
+
+.bubble{
+
+    max-width:75%;
+
+    padding:15px 20px;
+
+    border-radius:18px;
+
+    background:#f1f8e9;
+
+}
+
+
+
+
+
+.bubble h4{
+
+    color:#2e7d32;
+
+    margin-bottom:8px;
+
+}
+
+
+
+
+
+.bubble p{
+
+    line-height:1.6;
+
+}
+
+
+
+
+
+/* FARMER MESSAGE */
+
+
+.farmer{
+
+    flex-direction:row-reverse;
+
+}
+
+
+
+.farmer .bubble{
+
+    background:#2e7d32;
+
+    color:white;
+
+}
+
+
+
+.farmer .bubble h4{
+
+    color:white;
+
+}
+
+
+
+
+
+
+
+/* ================================
+        AI RESULT CARD
+================================ */
+
+
+.result-card{
+
+
+    background:white;
+
+    border-left:5px solid #2e7d32;
+
+    padding:15px;
+
+    margin:15px 0;
+
+    border-radius:10px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+
+
+.result-card h3{
+
+    color:#d84315;
+
+}
+
+
+
+.result-card span{
+
+    color:#2e7d32;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+ul{
+
+    margin-left:20px;
+
+}
+
+
+li{
+
+    margin:8px 0;
+
+}
+
+
+
+
+
+
+
+/* ================================
+        INPUT AREA
+================================ */
+
+
+.input-area{
+
+    margin-top:20px;
+
+    background:white;
+
+    padding:12px;
+
+    border-radius:50px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+
+
+
+
+.input-area input{
+
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    font-size:16px;
+
+    padding:12px;
+
+}
+
+
+
+
+
+.input-area button{
+
+
+    border:none;
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+
+
+.upload,
+.voice{
+
+
+    background:#e8f5e9;
+
+    color:#2e7d32;
+
+}
+
+
+
+.send{
+
+    background:#2e7d32;
+
+    color:white;
+
+}
+
+
+
+
+
+/* ================================
+        DARK MODE
+================================ */
+
+
+.dark{
+
+    background:#121212;
+
+    color:white;
+
+}
+
+
+
+.dark .welcome,
+.dark .chat-box,
+.dark .bubble,
+.dark .input-area,
+.dark .result-card{
+
+    background:#1e1e1e;
+
+    color:white;
+
+}
+
+
+
+
+
+
+/* ================================
+        RESPONSIVE
+================================ */
+
+
+
+@media(max-width:768px){
+
+
+.navbar{
+
+    padding:0 15px;
+
+}
+
+
+
+.logo{
+
+    font-size:21px;
+
+}
+
+
+
+.quick-actions{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+.chat-box{
+
+    height:450px;
+
+}
+
+
+
+.bubble{
+
+    max-width:85%;
+
+}
+
+
+
+}
+
+
+
+@media(max-width:450px){
+
+
+.quick-actions{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.nav-icons{
+
+    gap:15px;
+
+}
+
+
+
+.welcome h2{
+
+    font-size:20px;
+
+}
+
+
+}
