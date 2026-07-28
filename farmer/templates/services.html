@@ -1,37 +1,10 @@
+{% include 'base.html' %}
 {% load static %}
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | AI Farmer Advisory System</title>
-
-    <link rel="stylesheet" href="{% static 'services.css' %}">
-</head>
-<body>
-
-<!-- Header -->
-<header>
-
-    <div class="logo">
-        🌾 AI Farmer
-    </div>
-
-    <nav>
-
-        <a href="home.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="services.html" class="active">Services</a>
-        <a href="contact.html">Contact</a>
-        <a href="login.html">Login</a>
-
-    </nav>
-
-</header>
-
+{% block css%}
+<link rel="stylesheet" href="{% static 'css/services.css' %}">
+{% endblock %}
 <!-- Hero Section -->
-
+{% block content %}
 <section class="service-hero">
 
     <div class="hero-content">
@@ -188,18 +161,7 @@
     <button>Get Started</button>
 
 </section>
+{% endblock %}
 
-<!-- Footer -->
 
-<footer>
 
-    <p>© 2026 AI Farmer Advisory System</p>
-
-    <br>
-
-    <b># Made by Niraj, Rohit and Anshul</b>
-
-</footer>
-
-</body>
-</html>
