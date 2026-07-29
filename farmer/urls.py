@@ -10,5 +10,9 @@ path("register/", views.register, name="register"),
 path("profile/", views.profile, name="profile"),
 path("services/", views.services, name="services"),
 path("weather/", views.weather, name="weather"),
+<<<<<<< HEAD
 path("contact/",views.contact,name="contact"),
 ]
+=======
+]
+>>>>>>> d1f9023983f917a7d069e1e4f3d78e5044add315

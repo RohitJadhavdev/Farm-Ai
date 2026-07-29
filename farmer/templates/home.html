@@ -1,5 +1,11 @@
-{% load static %}
 
+{% extends  'base.html' %}
+{% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -73,6 +79,9 @@
 
 </header>
 
+=======
+{%block content%}
+>>>>>>> d1f9023983f917a7d069e1e4f3d78e5044add315
 <section class="hero">
 
 <div class="overlay"></div>
@@ -140,15 +149,7 @@ weather prediction, disease detection and smart farming.
 
 </section>
 
-<footer>
-
-<p>© 2026 AI Farmer Advisory System</p><br>
-<b class="bb1"> # Made by Niraj,Rohit and anshul</b>
-</footer>
-
-<script src="{% static 'language.js' %}"></script>
+{%endblock%}
+{%block js%}
 <script src="{% static 'home.js' %}"></script>
-
-
-</body>
-</html>
+{%endblock%}

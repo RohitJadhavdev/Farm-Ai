@@ -1,23 +1,74 @@
-from django.shortcuts import render
+from django.shortcuts import render, redirect
+from .models import userRegistration
+from django.contrib import messages
 
 # Create your views here.
 def home(request):
-    return render(request,"home.html")
+    return render(request, "home.html")
+
+
 def about(request):
     return render(request, "about.html")
+
+
 def chat(request):
     return render(request, "ai-chat.html")
+
+
 def dashboard(request):
-    return render(request,"dashb.html")
+    return render(request, "dashb.html")
+
+
 def login(request):
-    return render(request,"login.html")
+    if request.method == "POST":
+        userName = request.POST.get("userName")
+        password = request.POST.get("password")
+
+        user = userRegistration.objects.filter(userName=userName, password=password).first()
+
+        if user:
+            messages.success(request, "Login successful")
+            return redirect("dashboard")
+        else:
+            messages.error(request, "Invalid username or password")
+            return redirect("login")
+
+    return render(request, "login.html")
+
+
 def register(request):
-    return render(request,"register.html")
+    if request.method == "POST":
+        fullName = request.POST.get("fullName")
+        userName = request.POST.get("userName")
+        password = request.POST.get("password")
+        email = request.POST.get("email")
+        phone = request.POST.get("phone")
+        userRegistration.objects.create(
+            fullName=fullName,
+            userName=userName,
+            password=password,
+            Email=email,
+            phone=phone,
+        )
+        messages.success(request, "Registration successfully")
+        return redirect("login")
+    return render(request, "register.html")
+
+
 def profile(request):
-    return render(request,"profile.html")
+    return render(request, "profile.html")
+
+
 def services(request):
-    return render(request,"services.html")
+    return render(request, "services.html")
+
+
 def weather(request):
+<<<<<<< HEAD
     return render(request,"weather.html")
 def contact(request):
     return render (request,"contact.html")
+=======
+    return render(request, "weather.html")
+
+>>>>>>> d1f9023983f917a7d069e1e4f3d78e5044add315
