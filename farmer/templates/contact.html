@@ -1,4 +1,9 @@
+{% extends 'base.html' %}
 {% load static %}
+{% block css %} <link rel="stylesheet" href= "{% static "css/contact.css" %}">
+{% endblock%}
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +14,7 @@
     <!-- Google Font -->
     <link rel="stylesheet" href= "{% static "css/contact.css" %}">
 
-    
+{% block content%}
 </head>
 
 <body>
@@ -115,13 +120,10 @@
     </div>
 
 </div>
+{% endblock %}
 
-<footer>
-
-     2026 AI-Based Farmer Query Support & Advisory System |
-    Empowering Farmers Through Artificial Intelligence 🌾
-
-</footer>
 
 </body>
+{% block js%}<script src="{% static 'contact.js' %}"></script>
+    {% endblock%}
 </html>

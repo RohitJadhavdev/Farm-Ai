@@ -64,11 +64,10 @@ def services(request):
 
 
 def weather(request):
-<<<<<<< HEAD
+
     return render(request,"weather.html")
+
 def contact(request):
     return render (request,"contact.html")
-=======
-    return render(request, "weather.html")
 
->>>>>>> d1f9023983f917a7d069e1e4f3d78e5044add315
+
