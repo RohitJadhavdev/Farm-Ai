@@ -1,0 +1,157 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>{% block title %}AgriAI{% endblock %}</title>
+
+<link rel="stylesheet" href="{% static 'css/home2.css' %}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+<div class="logo">
+
+<img src="{% static 'images/logo.png' %}" alt="Logo">
+
+<h2>AgriAI</h2>
+
+</div>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="{% url 'home2' %}">Home</a></li>
+
+<li><a href="#">Features</a></li>
+
+<li><a href="{% url 'about' %}">About</a></li>
+
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<div class="nav-btn">
+
+<a href="{% url 'login' %}" class="login">
+Login
+</a>
+
+<a href="{% url 'register' %}" class="register">
+Register
+</a>
+
+</div>
+
+</header>
+
+<!-- ================= PAGE CONTENT ================= -->
+
+{% block content %}
+
+{% endblock %}
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<h2>🌱 AgriAI</h2>
+
+<p>
+
+AI Farmer Query & Advisory System provides
+crop recommendations, weather forecasting,
+AI chatbot assistance and disease detection.
+
+</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<a href="{% url 'home2' %}">Home</a>
+
+<a href="{% url 'about' %}">About</a>
+
+<a href="#">Features</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Services</h3>
+
+<a href="#">AI Chatbot</a>
+
+<a href="#">Weather Forecast</a>
+
+<a href="#">Crop Recommendation</a>
+
+<a href="#">Disease Detection</a>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Contact</h3>
+
+<p>📍 Maharashtra, India</p>
+
+<p>📧 agriai@gmail.com</p>
+
+<p>📞 +91 9876543210</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2026 AgriAI | AI Farmer Query & Advisory System
+
+</div>
+
+</footer>
+
+<script src="{% static 'js/home2.js' %}"></script>
+
+</body>
+
+</html>

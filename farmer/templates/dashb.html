@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Farmer Dashboard</title>
-    <link rel="stylesheet" href="{% static 'dashb.css' %}">
+    <link rel="stylesheet" href="{% static 'css/dashb.css' %}">
 </head>
 <body>
 
@@ -15,13 +15,13 @@
 
         <h2>🌾 AI Farmer</h2>
         <nav>
-        <a href="#">🏠 Dashboard</a>
+        <a href="{% url 'dashb' %}">🏠 Dashboard</a>
         <a href="#">🤖 Ask AI</a>
         <a href="#">🌱 Crop Advisory</a>
         <a href="#">🐛 Disease Detection</a>
-        <a href="#">☁ Weather</a>
+        <a href="{% url 'weather' %}">☁ Weather</a>
         <a href="#">📈 Market Price</a>
-        <a href="#">👤 Profile</a>
+        <a href="{% url 'profile' %}">👤 Profile</a>
         <a href="#">🚪 Logout</a>
         </nav>
     </div>

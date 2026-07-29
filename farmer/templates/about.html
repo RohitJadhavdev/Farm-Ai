@@ -1,3 +1,6 @@
+
+{% extends 'base.html' %}
+
 {% load static %}
 
 <!DOCTYPE html>
@@ -10,7 +13,7 @@
 
     <title>About | AI Farmer Advisory System</title>
 
-    <link rel="stylesheet" href="{% static 'about.css' %}">
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
 
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -430,6 +433,27 @@ Get Started
 </p>
 
 </footer>
+
+
+
+
+{% block title %}
+
+About
+
+{% endblock %}
+
+{% block content %}
+
+<h1>About Us</h1>
+
+<p>
+
+Your About Page Content
+
+</p>
+
+{% endblock %}
 
 <script src="{% static 'about.js' %}"></script>
 
