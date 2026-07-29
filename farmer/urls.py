@@ -10,4 +10,5 @@ path("register/", views.register, name="register"),
 path("profile/", views.profile, name="profile"),
 path("services/", views.services, name="services"),
 path("weather/", views.weather, name="weather"),
+path("contact/",views.contact,name="contact"),
 ]
