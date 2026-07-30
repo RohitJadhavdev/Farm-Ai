@@ -1,0 +1,506 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Farmer Query & Advisory System</title>
+
+<link rel="stylesheet" href="{% static 'css/home2.css' %}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="header">
+
+<div class="logo">
+
+<img src="{% static 'images/farmailogo2.png' %}" alt="logo" height="60px" weight="100px">
+
+<h2>AgriAI</h2>
+
+</div>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="#" class="active">Home</a></li>
+
+<li><a href="#">Features</a></li>
+
+<li><a href="{% url 'about' %}">About</a></li>
+
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<div class="nav-btn">
+
+<a href="{% url 'login' %}" class="login">Login</a>
+
+<a href="{% url 'register' %}" class="register">Register</a>
+
+</div>
+
+</header>
+
+<!-- ================= AI CHAT ================= -->
+
+<section class="ai-search">
+
+<div class="ai-box">
+
+<h2>
+
+🤖 Ask AgriAI Assistant
+
+</h2>
+
+<p>
+
+Ask anything about farming, crops, weather, fertilizers or diseases.
+
+</p>
+
+<div class="search-box">
+
+<div class="ai-icon">
+    <i class="fa-solid fa-robot"></i>
+</div>
+
+
+<input
+type="text"
+id="heroMessage"
+placeholder="Type your farming question...">
+
+<button id="heroSend">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+</button>
+
+</div>
+
+<div class="quick-buttons">
+
+<button>🌾 Best Crop</button>
+
+<button>🌦 Weather</button>
+
+<button>🐛 Disease</button>
+
+<button>💰 Market Price</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<span class="tag">
+
+🌱 AI Powered Agriculture
+
+</span>
+
+<h1>
+
+Smart Farming
+
+<br>
+
+Better Future
+
+</h1>
+
+<p>
+
+AI Farmer Query & Advisory System helps farmers by providing crop recommendations, weather forecasting, disease detection, market prices and instant AI support.
+
+</p>
+
+<div class="hero-btn">
+
+<a href="{% url 'register' %}" class="btn1">
+
+Get Started
+
+</a>
+
+<a href="#" class="btn2">
+
+Learn More
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<img src="{% static 'images/farm.png' %}" alt="Farmer">
+
+<!-- <div class="weather-card">
+
+<i class="fa-solid fa-cloud-sun"></i>
+
+<div>
+
+<h4>Weather</h4>
+
+<p>28°C Sunny</p>
+
+</div>
+
+</div>
+
+<div class="crop-card">
+
+<i class="fa-solid fa-seedling"></i>
+
+<div>
+
+<h4>Crop Advice</h4>
+
+<p>Soybean Recommended</p>
+
+</div>
+
+</div>
+
+</div> -->
+
+</section>
+
+
+<!-- WHY USE AGRIAI -->
+
+<section class="why">
+
+    <h2>Why Use AgriAI?</h2>
+
+    <p class="section-text">
+        Helping farmers make smarter decisions using Artificial Intelligence.
+    </p>
+
+    <div class="why-container">
+
+        <div class="why-card">
+            <i class="fa-solid fa-clock"></i>
+            <h3>24×7 Support</h3>
+            <p>Ask farming questions anytime.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa-solid fa-brain"></i>
+            <h3>AI Powered</h3>
+            <p>Accurate crop and farming advice.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa-solid fa-language"></i>
+            <h3>Multi Language</h3>
+            <p>English, Hindi & Marathi.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa-solid fa-seedling"></i>
+            <h3>Better Farming</h3>
+            <p>Increase productivity and profit.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!----->
+
+<section class="work">
+
+<h2>How It Works</h2>
+
+<div class="work-box">
+
+<div class="step">
+
+<div class="circle">1</div>
+
+<h3>Ask Question</h3>
+
+</div>
+
+<div class="step">
+
+<div class="circle">2</div>
+
+<h3>AI Analysis</h3>
+
+</div>
+
+<div class="step">
+
+<div class="circle">3</div>
+
+<h3>Get Solution</h3>
+
+</div>
+
+<div class="step">
+
+<div class="circle">4</div>
+
+<h3>Improve Farming</h3>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="mission">
+
+<h2>Our Mission</h2>
+
+<p>
+
+To empower farmers with Artificial Intelligence by providing
+accurate crop recommendations, weather updates,
+disease detection and modern farming guidance.
+
+</p>
+
+</section>
+
+
+<!---->
+<section class="ai-features">
+
+<h2>AI Features</h2>
+
+<div class="feature-grid">
+
+<div>
+
+🤖 AI Chatbot
+
+</div>
+
+<div>
+
+🌤 Weather Forecast
+
+</div>
+
+<div>
+
+🌱 Crop Recommendation
+
+</div>
+
+<div>
+
+🐛 Disease Detection
+
+</div>
+
+<div>
+
+💰 Market Price
+
+</div>
+
+<div>
+
+🏛 Government Schemes
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+<div class="stat-card">
+
+<h2>5000+</h2>
+
+<p>Farmers</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>24×7</h2>
+
+<p>AI Support</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>98%</h2>
+
+<p>Accuracy</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>15K+</h2>
+
+<p>Queries Solved</p>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo -->
+        <div class="footer-box">
+
+            <h2>
+                🌱 AgriAI
+            </h2>
+
+            <p>
+                AI Farmer Query & Advisory System helps farmers with crop
+                recommendations, weather forecasting, disease detection,
+                and AI-powered advisory services.
+            </p>
+
+            <div class="social">
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Links -->
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="#">Home</a>
+
+            <a href="#">Features</a>
+
+            <a href="#">About</a>
+
+            <a href="#">Contact</a>
+
+        </div>
+
+        <!-- Services -->
+
+        <div class="footer-box">
+
+            <h3>Services</h3>
+
+            <a href="#">AI Chatbot</a>
+
+            <a href="#">Weather Forecast</a>
+
+            <a href="#">Crop Recommendation</a>
+
+            <a href="#">Disease Detection</a>
+
+        </div>
+
+        <!-- Contact -->
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>
+                <i class="fas fa-location-dot"></i>
+                Maharashtra, India
+            </p>
+
+            <p>
+                <i class="fas fa-envelope"></i>
+                agriai@gmail.com
+            </p>
+
+            <p>
+                <i class="fas fa-phone"></i>
+                +91 9876543210
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 AgriAI | AI Farmer Query & Advisory System
+
+    </div>
+
+</footer>
+
+<!-- Scroll Top -->
+
+<button id="topBtn">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+
+<script src="{% static 'js/home2.js' %}"></script>
+
+</body>
+
+</html>

@@ -1,8 +1,9 @@
-{% include 'base.html' %}
+{% extends 'base.html' %}
 {% load static %}
-{% block css%}
+{% block css %}
 <link rel="stylesheet" href="{% static 'css/services.css' %}">
 {% endblock %}
+
 <!-- Hero Section -->
 {% block content %}
 <section class="service-hero">

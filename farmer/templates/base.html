@@ -4,25 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> 
-    {% block title %}
-    Farm Mitra AI
-    {% endblock%}</title>
+    <title>{% block title %}Farm Mitra AI{% endblock %}</title>
     <link rel="stylesheet" href="{% static 'css/header.css' %}">
     <link rel="stylesheet" href="{% static 'css/footer.css' %}">
-    {% block css %}
-    {% endblock %}
+    {% block css %}{% endblock %}
 </head>
 <body>
-    
-{% include 'includes/header.html' %}
-<main>
-    {% block content %}
-    {% endblock %}
-</main>
-{% include 'includes/footer.html' %}
-<script src="{% static 'js/header.js' %}"></script>
-{% block js %}
-{% endblock %}
+    {% include 'includes/header.html' %}
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    {% include 'includes/footer.html' %}
+    <script src="{% static 'js/header.js' %}"></script>
+    {% block js %}{% endblock %}
 </body>
 </html>
