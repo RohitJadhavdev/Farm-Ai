@@ -1,3 +1,4 @@
+
 *{
 margin:0;
 padding:0;
@@ -17,10 +18,9 @@ background:#f3fff4;
 /* Hero */
 
 .hero{
-
+background-image: url('/static/images/farmer.png');
 height:100vh;
 
-background:url("farm.jpg");
 
 background-size:cover;
 
