@@ -1,50 +1,176 @@
+{% extends  'base.html' %}
 {% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/weather.css' %}">
+{% endblock %}
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather</title>
-    <link rel="stylesheet" href="{% static 'weather.css' %}">
+
+    <title>Today's Weather | AI Farmer Advisory System</title>
+
+    <link rel="stylesheet" href="{% static 'css/weather.css' %}">
+
 </head>
+{% block content%}
 <body>
+
+<section class="weather-page">
+
+    <h1>🌦 Today's Weather</h1>
+
+    <p class="subtitle">
+        Real-time weather information for better farming decisions.
+    </p>
+
+    <!-- Weather Card -->
 
     <div class="weather-card">
 
-        <h1>☀ Weather</h1>
+        <div class="top">
 
-        <h2>Nashik</h2>
+            <div class="location">
 
-        <div class="temp">
-            29°C
+                <h2>📍 Nagpur, Maharashtra</h2>
+
+                <p id="date">29 July 2026</p>
+
+            </div>
+
+            <div class="icon">
+
+                <img src="{% static 'images/sun.png' %}" alt="Weather Icon">
+
+            </div>
+
         </div>
 
-        <p>Sunny</p>
+        <div class="temperature">
 
-        <div class="details">
-            <div class="box">
-                <h3>Humidity</h3>
-                <p>65%</p>
-            </div>
+            <h1>31°C</h1>
 
-            <div class="box">
-                <h3>Wind</h3>
-                <p>10 km/h</p>
-            </div>
+            <h3>☀️ Mostly Sunny</h3>
 
-            <div class="box">
-                <h3>Rain</h3>
-                <p>20%</p>
-            </div>
-
-            <div class="box">
-                <h3>Pressure</h3>
-                <p>1012 hPa</p>
-            </div>
         </div>
 
     </div>
+
+    <!-- Weather Details -->
+
+    <div class="details">
+
+        <div class="detail-card">
+
+            <h3>💧 Humidity</h3>
+
+            <p>65%</p>
+
+        </div>
+
+        <div class="detail-card">
+
+            <h3>🌬 Wind Speed</h3>
+
+            <p>12 km/h</p>
+
+        </div>
+
+        <div class="detail-card">
+
+            <h3>🌡 Feels Like</h3>
+
+            <p>33°C</p>
+
+        </div>
+
+        <div class="detail-card">
+
+            <h3>☁ Cloud Cover</h3>
+
+            <p>30%</p>
+
+        </div>
+
+        <div class="detail-card">
+
+            <h3>🌧 Rain Chance</h3>
+
+            <p>20%</p>
+
+        </div>
+
+        <div class="detail-card">
+
+            <h3>👁 Visibility</h3>
+
+            <p>10 km</p>
+
+        </div>
+
+    </div>
+
+    <!-- Sunrise & Sunset -->
+
+    <div class="sun-section">
+
+        <div class="sun-card">
+
+            <h3>🌅 Sunrise</h3>
+
+            <p>5:58 AM</p>
+
+        </div>
+
+        <div class="sun-card">
+
+            <h3>🌇 Sunset</h3>
+
+            <p>6:47 PM</p>
+
+        </div>
+
+    </div>
+
+    <!-- Farmer Advice -->
+
+    <div class="advice">
+
+        <h2>🌱 AI Farming Advice</h2>
+
+        <ul>
+
+            <li>✅ Good day for irrigation.</li>
+
+            <li>✅ Low chance of heavy rainfall.</li>
+
+            <li>✅ Suitable for fertilizer application.</li>
+
+            <li>⚠ Monitor soil moisture during afternoon.</li>
+
+        </ul>
+
+    </div>
+
+    <!-- Refresh Button -->
+
+    <div class="refresh">
+
+        <button id="refreshBtn">
+
+            🔄 Refresh Weather
+
+        </button>
+
+    </div>
+
+</section>
+{% endblock %}
+
+{%block js%} <script src="{% static 'js/weather.js' %}"></script>{% endblock %}
 
 </body>
 </html>
