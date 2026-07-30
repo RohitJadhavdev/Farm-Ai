@@ -1,0 +1,150 @@
+*{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+    }
+
+body{
+            background:#f4f8f4;
+}
+
+.container{
+            width:90%;
+            max-width:1200px;
+            margin:60px auto;
+}
+
+.heading{
+            text-align:center;
+            margin-bottom:40px;
+}
+
+.heading h1{
+            color:#1b5e20;
+            font-size:40px;
+}
+
+.heading p{
+            color:#555;
+            margin-top:10px;
+}
+
+.contact-box{
+            display:flex;
+            flex-wrap:wrap;
+            background:#fff;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.left{
+            flex:1;
+            min-width:350px;
+            padding:40px;
+}
+
+.right{
+            flex:1;
+            min-width:350px;
+            background:#2e7d32;
+            color:white;
+            padding:40px;
+}
+
+h2{
+            margin-bottom:20px;
+}
+
+.input-group{
+            margin-bottom:20px;
+}
+
+label{
+            display:block;
+            margin-bottom:8px;
+            font-weight:500;
+}
+
+input, textarea{
+            width:100%;
+            padding:14px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            outline:none;
+            font-size:15px;
+}
+
+textarea{
+            resize:none;
+            height:150px;
+}
+
+button{
+            background:#2e7d32;
+            color:white;
+            border:none;
+            padding:14px 30px;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+            transition:.3s;
+}
+
+button:hover{
+            background:#1b5e20;
+}
+
+.info{
+            margin-top:25px;
+}
+
+.info p{
+            margin:15px 0;
+            line-height:28px;
+}
+
+.info span{
+            font-weight:bold;
+}
+
+.social{
+            margin-top:30px;
+}
+
+.social a{
+            text-decoration:none;
+            color:white;
+            margin-right:15px;
+            font-size:18px;
+}
+
+iframe{
+            width:100%;
+            height:250px;
+            border:0;
+            margin-top:25px;
+            border-radius:10px;
+}
+
+footer{
+            text-align:center;
+            padding:25px;
+            color:#666;
+            margin-top:20px;
+}
+
+@media(max-width:768px){
+
+            .contact-box{
+                flex-direction:column;
+            }
+
+            .heading h1{
+                font-size:32px;
+            }
+
+}
+
+    

@@ -1,4 +1,8 @@
+{% extends  'base.html' %}
 {% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/profile.css' %}">
+{% endblock %}
 
 <!DOCTYPE html>
 <html lang="en">
@@ -7,82 +11,129 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Farmer Profile</title>
 
-    <link rel="stylesheet" href="{% static 'profile.css' %}">
+    <link rel="stylesheet" href="{% static 'css/profile.css' %}">
 </head>
 <body>
+    {% block content %}
 
-    <div class="profile">
+<div class="profile-container">
 
-        <div class="top">
+    <div class="profile-header">
 
-            <img src="assets/image/farmer.png" alt="Farmer">
+    
 
-            <h2>Niraj Rokade</h2>
+        <h2>Anshul Kukade</h2>
 
-            <p>🌾 Smart Farmer</p>
-
-        </div>
-
-        <div class="details">
-
-            <div class="box">
-                <h3>📱 Mobile</h3>
-                <p>9876543210</p>
-            </div>
-
-            <div class="box">
-                <h3>📍 Village</h3>
-                <p>Nashik</p>
-            </div>
-
-            <div class="box">
-                <h3>📧 Email</h3>
-                <p>niraj@gmail.com</p>
-            </div>
-
-            <div class="box">
-                <h3>🌱 Queries</h3>
-                <p>15</p>
-            </div>
-
-        </div>
-
-        <button>Edit Profile</button>
+        <p>👨‍🌾 Farmer Profile</p>
 
     </div>
 
+    <form>
+
+        <h3>Personal Information</h3>
+
+        <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+        </div>
+
+        <div class="row">
+
+            <div class="input-box">
+                <label>Mobile Number</label>
+                <input type="tel" placeholder="9876543210">
+            </div>
+
+            <div class="input-box">
+                <label>Age</label>
+                <input type="number" placeholder="30">
+            </div>
+
+        </div>
+
+        <div class="input-box">
+            <label>Village</label>
+            <input type="text" placeholder="Enter village">
+        </div>
+
+        <h3>Farm Information</h3>
+
+        <div class="row">
+
+            <div class="input-box">
+                <label>Farm Area</label>
+                <input type="text" placeholder="2 Acres">
+            </div>
+
+            <div class="input-box">
+                <label>Soil Type</label>
+
+                <select>
+                    <option>Black Soil</option>
+                    <option>Red Soil</option>
+                    <option>Clay Soil</option>
+                    <option>Sandy Soil</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="input-box">
+
+            <label>Current Crop</label>
+
+            <select>
+
+                <option>Rice</option>
+                <option>Wheat</option>
+                <option>Cotton</option>
+                <option>Soybean</option>
+                <option>Tomato</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-box">
+
+            <label>Preferred Language</label>
+
+            <select>
+
+                <option>English</option>
+                <option>Marathi</option>
+                <option>Hindi</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-box">
+
+            <label>About Your Farm</label>
+
+            <textarea placeholder="Write something about your farm..."></textarea>
+
+        </div>
+
+        <div class="buttons">
+
+            <button type="submit">Save Profile</button>
+
+            <button type="reset">Reset</button>
+
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}
+
+{% block js %}
+<script src="{% static 'profile.js' %}"></script>
+{% endblock %}
 </body>
+
 </html>
-
-
-<!-- <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile</title>
-    <link rel="stylesheet" href="./profile.css">
-</head>
-<body>
-
-    <div class="profile-card">
-
-        <img src="farmer.png" alt="profile">
-
-        <h2>Niraj Rokade</h2>
-
-        <p>Farmer ID : F001</p>
-
-        <div class="info">
-            <p><strong>Mobile :</strong> 9876543210</p>
-            <p><strong>Village :</strong> Nashik</p>
-            <p><strong>Email :</strong> niraj@gmail.com</p>
-            <p><strong>Total Queries :</strong> 15</p>
-        </div>
-
-        <button>Edit Profile</button>
-
-    </div>
-
-</body>
-</html> -->

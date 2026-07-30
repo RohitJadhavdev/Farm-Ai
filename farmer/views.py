@@ -64,5 +64,10 @@ def services(request):
 
 
 def weather(request):
-    return render(request, "weather.html")
+
+    return render(request,"weather.html")
+
+def contact(request):
+    return render (request,"contact.html")
+
 
