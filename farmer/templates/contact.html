@@ -1,23 +1,16 @@
 {% extends 'base.html' %}
 {% load static %}
-{% block css %} <link rel="stylesheet" href= "{% static "css/contact.css" %}">
-{% endblock%}
 
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | AI Farmer Advisory System</title>
-
+{% block css %}
     <!-- Google Font -->
-    <link rel="stylesheet" href= "{% static "css/contact.css" %}">
+    <link rel="stylesheet" href= "{% static 'css/contact.css' %}">
+{% endblock %}
 
-{% block content%}
-</head>
+{% block content %}
 
-<body>
+
+
 
 <div class="container">
 
@@ -34,8 +27,8 @@
 
             <h2>Send Us a Message</h2>
 
-            <form>
-
+<form id="contactForm">
+    
                 <div class="input-group">
                     <label>Full Name</label>
                     <input type="text" placeholder="Enter your full name">
@@ -123,7 +116,6 @@
 {% endblock %}
 
 
-</body>
-{% block js%}<script src="{% static 'contact.js' %}"></script>
+
+{% block js%}<script src="{% static 'js/contact.js' %}"></script>
     {% endblock%}
-</html>

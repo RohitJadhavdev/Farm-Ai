@@ -42,7 +42,7 @@ Explore
 
 <div class="about-image">
 
-<img src="../images/about-farmer.png" alt="Farmer">
+<img src="{% static 'images/about-farmer.png' %}" alt="Farmer">
 
 </div>
 
@@ -380,11 +380,11 @@ Get Started
 
 </section>
 
-<<<<<<< HEAD
 {% endblock %}
-{% block js %}
-=======
-<footer>
+
+
+
+<!-- <footer>
 
 <p>
 
@@ -392,22 +392,19 @@ Get Started
 
 </p>
 
-</footer>
+</footer> -->
 
 
-
-
-
-
-<h1>About Us</h1>
+<!-- <h1>About Us</h1>
 
 <p>
 
 Your About Page Content
 
-</p>
+</p> -->
 
 
->>>>>>> niraj_branch
+{% block js %}
 <script src="{% static 'about.js' %}"></script>
 {% endblock %}
+
