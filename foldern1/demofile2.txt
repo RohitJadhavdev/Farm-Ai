@@ -1,4 +1,0 @@
-   my name is niraj ,
-   this is demo2.txt file
-   cretaed for git init
-
