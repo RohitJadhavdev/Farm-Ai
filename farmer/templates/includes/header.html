@@ -12,14 +12,30 @@
 <nav>
 
 <ul class="nav-links">
-
+<!-- 
 <li><a href="{% url 'home' %}" class="active">Home</a></li>
 
-<li><a href="#">Features</a></li>
+<li><a href="{% url 'features' %}">Features</a></li>
 
 <li><a href="{% url 'about' %}">About</a></li>
 
-<li><a href="{% url 'contact' %}">Contact</a></li>
+<li><a href="{% url 'contact' %}">Contact</a></li> -->
+
+<!--replaced-->
+
+<li><a href="{% url 'home' %}" class="{% if request.path == '/' %}active{% endif %}">Home</a></li>
+
+<li><a href="{% url 'features' %}" class="{% if request.path == '/features/' %}active{% endif %}">Features</a></li>
+
+<li><a href="{% url 'about' %}" class="{% if request.path == '/about/' %}active{% endif %}">About</a></li>
+
+<li><a href="{% url 'contact' %}" class="{% if request.path == '/contact/' %}active{% endif %}">Contact</a></li>
+
+<!-- <li><a id="home" href="{% url 'home' %}">Home</a></li>
+<li><a id="features" href="{% url 'features' %}">Features</a></li>
+<li><a id="about" href="{% url 'about' %}">About</a></li>
+<li><a id="contact" href="{% url 'contact' %}">Contact</a></li> -->
+
 
 </ul>
 
@@ -27,10 +43,23 @@
 
 <div class="nav-btn">
 
-<a href="{% url 'login' %}" class="login">Login</a>
+<!-- <a href="{% url 'login' %}" class="login">Login</a> -->
+
+<a id="login" href="{% url 'login' %}" class="login">Login</a>
 
 <a href="{% url 'register' %}" class="register">Register</a>
 
 </div>
+
+
+<!-- <button id="languageBtn">Language</button>
+
+<div id="languageMenu">
+    <div class="language-item" data-lang="en">English</div>
+    <div class="language-item" data-lang="hi">Hindi</div>
+    <div class="language-item" data-lang="mr">Marathi</div>
+</div>
+
+<span id="currentLanguage">English</span> -->
 
 </header>

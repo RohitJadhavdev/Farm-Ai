@@ -1,10 +1,15 @@
-{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
+ {% load static %}
+
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>{% block title %}Farm Mitra AI{% endblock %}</title>
+
     <link rel="stylesheet" href="{% static 'css/header.css' %}">
     <link rel="stylesheet" href="{% static 'css/footer.css' %}">
     <link rel="stylesheet"
@@ -12,15 +17,21 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    {% block css %}{% endblock %}
+    {% block css %}
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    {% endblock %}
 </head>
+
 <body>
     {% include 'includes/header.html' %}
     <main>
-        {% block content %}{% endblock %}
+    {% block content %}{% endblock %}
     </main>
     {% include 'includes/footer.html' %}
-    <script src="{% static 'js/header.js' %}"></script>
+    <!-- <script src="{% static 'js/header.js' %}"></script> -->
     {% block js %}{% endblock %}
 </body>
+<!-- <h1 style="background:red;color:white;text-align:center;">
+    BASE HTML LOADED
+</h1> -->
 </html>

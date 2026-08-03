@@ -1,0 +1,423 @@
+/*==================================
+FEATURE HERO
+==================================*/
+
+.feature-hero{
+
+    padding:120px 8% 80px;
+    background:linear-gradient(135deg,#E8F5E9,#F8FFF8);
+    text-align:center;
+    
+
+}
+
+.feature-tag{
+
+    display:inline-block;
+    padding:10px 20px;
+    background:#2E7D32;
+    color:#fff;
+    border-radius:30px;
+    font-weight:600;
+    margin-bottom:25px;
+
+}
+
+.feature-hero h1{
+
+    font-size:55px;
+    color:#1B5E20;
+    line-height:70px;
+    margin-bottom:25px;
+
+}
+
+.feature-hero p{
+
+    max-width:850px;
+    margin:auto;
+    color:#666;
+    font-size:18px;
+    line-height:32px;
+
+}
+
+/*==================================
+SECTION TITLE
+==================================*/
+
+.section-title{
+
+    text-align:center;
+    margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+    font-size:42px;
+    color:#1B5E20;
+    margin-bottom:15px;
+
+}
+
+.section-title p{
+
+    color:#666;
+    font-size:18px;
+
+}
+
+/*==================================
+CORE FEATURES
+==================================*/
+
+.core-features{
+
+    padding:90px 8%;
+
+}
+
+.feature-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+
+}
+
+.feature-card{
+
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 18px 40px rgba(46,125,50,.18);
+
+}
+
+.feature-card i{
+
+    width:90px;
+    height:90px;
+
+    line-height:90px;
+
+    background:#E8F5E9;
+
+    color:#2E7D32;
+
+    border-radius:50%;
+
+    font-size:36px;
+
+    margin-bottom:25px;
+
+    transition:.4s;
+
+}
+
+.feature-card:hover i{
+
+    background:#2E7D32;
+    color:#fff;
+    transform:rotate(8deg);
+
+}
+
+.feature-card h3{
+
+    color:#1B5E20;
+    margin-bottom:18px;
+    font-size:24px;
+
+}
+
+.feature-card p{
+
+    color:#666;
+    line-height:30px;
+
+}
+
+/*==================================
+ANIMATION
+==================================*/
+
+.feature-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* /*==================================
+RESPONSIVE
+==================================
+
+@media(max-width:991px){
+
+.feature-hero h1{
+
+font-size:42px;
+line-height:55px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.feature-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.feature-hero{
+
+padding:100px 20px 60px;
+
+}
+
+.feature-hero h1{
+
+font-size:34px;
+line-height:45px;
+
+}
+
+.section-title h2{
+
+font-size:32px;
+
+}
+
+}
+ */
+
+ /*==================================
+BENEFITS
+==================================*/
+
+.benefits{
+    padding:90px 8%;
+    background:#F8FFF8;
+}
+
+.benefit-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.benefit-card{
+    background:#fff;
+    padding:35px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.benefit-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 18px 35px rgba(46,125,50,.18);
+}
+
+.benefit-card i{
+    font-size:45px;
+    color:#2E7D32;
+    margin-bottom:20px;
+}
+
+.benefit-card h3{
+    color:#1B5E20;
+    margin-bottom:15px;
+}
+
+.benefit-card p{
+    color:#666;
+    line-height:28px;
+}
+
+/*==================================
+WORKFLOW
+==================================*/
+
+.workflow{
+    padding:90px 8%;
+    background:#E8F5E9;
+}
+
+.workflow-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:30px;
+}
+
+.workflow-card{
+    background:#fff;
+    padding:35px;
+    text-align:center;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.workflow-card:hover{
+    transform:translateY(-10px);
+}
+
+.number{
+    width:65px;
+    height:65px;
+    margin:auto;
+    margin-bottom:20px;
+    border-radius:50%;
+    background:#2E7D32;
+    color:#fff;
+    font-size:26px;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.workflow-card h3{
+    color:#1B5E20;
+    margin-bottom:15px;
+}
+
+.workflow-card p{
+    color:#666;
+    line-height:28px;
+}
+
+/*==================================
+TECHNOLOGY
+==================================*/
+
+.technology{
+    padding:90px 8%;
+}
+
+.tech-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+    gap:25px;
+}
+
+.tech-card{
+    background:#fff;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    font-size:20px;
+    font-weight:600;
+    color:#2E7D32;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.tech-card:hover{
+    background:#2E7D32;
+    color:#fff;
+    transform:translateY(-8px);
+}
+
+/*==================================
+CTA
+==================================*/
+
+.feature-cta{
+    padding:100px 8%;
+    text-align:center;
+    background:linear-gradient(135deg,#2E7D32,#4CAF50);
+    color:#fff;
+}
+
+.feature-cta h2{
+    font-size:46px;
+    margin-bottom:20px;
+}
+
+.feature-cta p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:35px;
+    font-size:18px;
+    line-height:32px;
+}
+
+.cta-btn{
+    display:inline-block;
+    padding:15px 40px;
+    background:#fff;
+    color:#2E7D32;
+    font-size:18px;
+    font-weight:600;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.cta-btn:hover{
+    background:#1B5E20;
+    color:#fff;
+    transform:translateY(-5px);
+}
+
+/*==================================
+RESPONSIVE
+==================================*/
+
+@media(max-width:768px){
+
+.benefit-container,
+.workflow-container,
+.tech-grid{
+    grid-template-columns:1fr;
+}
+
+.feature-cta h2{
+    font-size:34px;
+}
+
+.feature-cta p{
+    font-size:16px;
+}
+
+.cta-btn{
+    padding:12px 28px;
+    font-size:16px;
+}
+
+}

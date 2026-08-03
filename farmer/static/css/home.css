@@ -1,7 +1,7 @@
 /*==============================
 GOOGLE FONT
 ==============================*/
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
 *{
     margin:0;
@@ -10,7 +10,7 @@ GOOGLE FONT
     font-family:'Poppins',sans-serif;
     scroll-behavior:smooth;
 }
-
+ */
 body{
     background:#f8fff8;
     color:#333;
@@ -41,7 +41,7 @@ COLORS
 /*==============================
 NAVBAR
 ==============================*/
-
+/* 
 .header{
 
     position:fixed;
@@ -130,7 +130,7 @@ NAVBAR
 
     border-radius:30px;
 
-}
+} */
 
 /*==============================
 AI SEARCH
@@ -172,7 +172,9 @@ AI SEARCH
 
     margin:18px 0 30px;
 
-}
+} 
+
+
 
 /**/
 
@@ -551,9 +553,9 @@ STATISTICS
 
 }
 
-/*====================================
+/* /*====================================
 FOOTER
-====================================*/
+====================================
 
 .footer{
 
@@ -641,7 +643,7 @@ FOOTER
     border-top:1px solid rgba(255,255,255,.15);
     color:#bbb;
 
-}
+} */
 
 /*====================================
 SCROLL BUTTON
@@ -684,7 +686,7 @@ RESPONSIVE
 
 @media(max-width:991px){
 
-.header{
+/* .header{
 
     flex-direction:column;
     gap:20px;
@@ -696,7 +698,7 @@ RESPONSIVE
     flex-wrap:wrap;
     justify-content:center;
 
-}
+} */
 
 .hero{
 

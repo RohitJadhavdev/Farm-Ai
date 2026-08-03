@@ -23,6 +23,7 @@ def dashboard(request):
     return render(request, "dashb.html")
 
 
+
 def login(request):
     if request.method == "POST":
         userName = request.POST.get("userName")
@@ -75,3 +76,6 @@ def contact(request):
     return render (request,"contact.html")
 
 
+
+def features(request):
+    return render(request, "features.html")
